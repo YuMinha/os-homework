@@ -35,11 +35,4 @@ git clone --recurse-submodules https://github.com/YuMinha/os-homework.git
 cd os-homework/homework-3 && make && ./test.sh
 ```
 
-<details>
-<summary>⚠️ Windows에서 <code>homework-2</code>, <code>homework-4</code> 체크아웃이 실패한다면</summary>
-
-원본 레포에 `*:Zone.Identifier` 파일이 커밋되어 있습니다. 파일명의 `:` 는 Windows에서 사용할 수 없어 체크아웃 단계에서 막힙니다.
-원본 레포에서 해당 파일을 삭제하면 해결됩니다. (Linux · macOS · GitHub 웹에서는 정상)
-</details>
-
 <p align="center"><sub>각 폴더는 원본 레포를 참조하는 git submodule 입니다 · 안드로이드 실습은 <a href="https://github.com/YuMinha/android-study">android-study</a></sub></p>
